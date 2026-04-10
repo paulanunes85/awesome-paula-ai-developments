@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="images/agentic-devops-vscode-white-background.png" alt="Awesome Paula AI" width="300"/>
+
+<br/>
+
 <img src="https://img.shields.io/badge/GitHub_Copilot-Plugins_%7C_Skills_%7C_Agents-0078D4?style=for-the-badge&logo=github-copilot&logoColor=white" alt="GitHub Copilot"/>
 
 # ✨ Awesome Paula AI 
