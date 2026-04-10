@@ -1,1 +1,3 @@
 .github/
+images/*
+!images/agentic-devops-vscode-white-background.png
