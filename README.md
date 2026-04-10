@@ -189,7 +189,7 @@ Prospecting, outreach, pipeline management, call prep, and deal strategy. Works 
 | 📊 **Monthly Insights** | [`monthly-insights/`](skills/monthly-insights/) | Generates interactive monthly HTML reports with Chart.js, account updates, field observations, and survey data |
 | 🌐 **Interactive Sites** | [`ms-interactive-sites/`](skills/ms-interactive-sites/) | Creates interactive React + Tailwind websites as landing pages or Multi-Page SPAs with Microsoft branding |
 | 🎬 **Presentation Engine** | [`ms-presentation-engine/`](skills/ms-presentation-engine/) | Generates standalone HTML presentations with keyboard navigation, 25+ educational slide types, and trilingual support |
-| 📐 **SDD Spec Engineer** | [`sdd-spec-engineer/`](skills/sdd-spec-engineer/) | Spec-Driven Development orchestrator — transforms natural language into production specs with EARS notation, Mermaid diagrams, and quality gates |
+| 📐 **SDD Spec Engineer** | [`sdd-spec-engineer/`](skills/sdd-spec-engineer/) | Complete Spec-Driven Development system — 6-phase pipeline (Scan → Discover → Spec → Design → Tasks → Analyze) with EARS notation, Mermaid diagrams, traceability matrices, and quality gates |
 | 🖼️ **SVG Professional** | [`svg-professional/`](skills/svg-professional/) | Generates editorial-quality SVG diagrams — flowcharts, architecture, scatter plots, timelines, org charts, and more |
 | 📋 **Workshop Survey** | [`workshop-survey-analysis/`](skills/workshop-survey-analysis/) | Interactive HTML dashboard analyzing Copilot adoption, agent maturity, and cross-workshop comparison |
 
