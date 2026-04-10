@@ -26,7 +26,7 @@ This repository is my **personal extensibility lab for AI Coding Agents**. Here 
 | Type | Description |
 |------|------------|
 | 🔌 **Plugins** | Complete packages with commands + skills for specific domains |
-| 🧠 **Skills** | `.skill` and `.md` files with specialized domain knowledge |
+| 🧠 **Skills** | `skill-name/SKILL.md` folders with specialized domain knowledge |
 | 🤖 **Agents** | Custom agents with orchestrated workflows |
 | 💬 **Prompts** | Reusable prompts (`.prompt.md`) |
 | 📋 **Instructions** | `.instructions.md` files with context rules |
@@ -183,15 +183,15 @@ Prospecting, outreach, pipeline management, call prep, and deal strategy. Works 
 
 > Skills are specialized files with deep domain knowledge, templates, rules, and golden references that guide the agent to produce high-quality output.
 
-| Skill | File | Description |
-|-------|------|------------|
-| 🔗 **MCP Builder** | [`mcp-builder.md`](skills/mcp-builder.md) | Complete guide for building high-quality MCP servers — 4 phases: research, implementation (TS/Python), testing, and evaluations |
-| 📊 **Monthly Insights** | [`monthly-insights.skill`](skills/monthly-insights.skill) | Generates interactive monthly HTML reports with Chart.js, account updates, field observations, and survey data |
-| 🌐 **Interactive Sites** | [`ms-interactive-sites.skill`](skills/ms-interactive-sites.skill) | Creates interactive React + Tailwind websites as landing pages or Multi-Page SPAs with Microsoft branding |
-| 🎬 **Presentation Engine** | [`ms-presentation-engine.skill`](skills/ms-presentation-engine.skill) | Generates standalone HTML presentations with keyboard navigation, 25+ educational slide types, and trilingual support |
-| 📐 **SDD Spec Engineer** | [`sdd-spec-engineer.skill`](skills/sdd-spec-engineer.skill) | Spec-Driven Development orchestrator — transforms natural language into production specs with EARS notation, Mermaid diagrams, and quality gates |
-| 🖼️ **SVG Professional** | [`svg-professional.skill`](skills/svg-professional.skill) | Generates editorial-quality SVG diagrams — flowcharts, architecture, scatter plots, timelines, org charts, and more |
-| 📋 **Workshop Survey** | [`workshop-survey-analysis.skill`](skills/workshop-survey-analysis.skill) | Interactive HTML dashboard analyzing Copilot adoption, agent maturity, and cross-workshop comparison |
+| Skill | Folder | Description |
+|-------|--------|------------|
+| 🔗 **MCP Builder** | [`mcp-builder/`](skills/mcp-builder/) | Complete guide for building high-quality MCP servers — 4 phases: research, implementation (TS/Python), testing, and evaluations |
+| 📊 **Monthly Insights** | [`monthly-insights/`](skills/monthly-insights/) | Generates interactive monthly HTML reports with Chart.js, account updates, field observations, and survey data |
+| 🌐 **Interactive Sites** | [`ms-interactive-sites/`](skills/ms-interactive-sites/) | Creates interactive React + Tailwind websites as landing pages or Multi-Page SPAs with Microsoft branding |
+| 🎬 **Presentation Engine** | [`ms-presentation-engine/`](skills/ms-presentation-engine/) | Generates standalone HTML presentations with keyboard navigation, 25+ educational slide types, and trilingual support |
+| 📐 **SDD Spec Engineer** | [`sdd-spec-engineer/`](skills/sdd-spec-engineer/) | Spec-Driven Development orchestrator — transforms natural language into production specs with EARS notation, Mermaid diagrams, and quality gates |
+| 🖼️ **SVG Professional** | [`svg-professional/`](skills/svg-professional/) | Generates editorial-quality SVG diagrams — flowcharts, architecture, scatter plots, timelines, org charts, and more |
+| 📋 **Workshop Survey** | [`workshop-survey-analysis/`](skills/workshop-survey-analysis/) | Interactive HTML dashboard analyzing Copilot adoption, agent maturity, and cross-workshop comparison |
 
 ---
 
@@ -254,14 +254,14 @@ awesome-paula-ai-developments/
 │   ├── productivity/               #    Personal Productivity
 │   └── sales/                      #    Sales AI
 ├── prompts/                        # 💬 Reusable prompts (.prompt.md)
-├── skills/                         # 🧠 Standalone skills
-│   ├── mcp-builder.md
-│   ├── monthly-insights.skill
-│   ├── ms-interactive-sites.skill
-│   ├── ms-presentation-engine.skill
-│   ├── sdd-spec-engineer.skill
-│   ├── svg-professional.skill
-│   └── workshop-survey-analysis.skill
+├── skills/                         # 🧠 Standalone skills (folder/SKILL.md)
+│   ├── mcp-builder/
+│   ├── monthly-insights/
+│   ├── ms-interactive-sites/
+│   ├── ms-presentation-engine/
+│   ├── sdd-spec-engineer/
+│   ├── svg-professional/
+│   └── workshop-survey-analysis/
 └── README.md
 ```
 
@@ -296,9 +296,9 @@ plugin-name/
    cp -r plugins/engineering ~/.vscode-insiders/agent-plugins/engineering
    ```
 
-3. **Skills** — Copy the `.skill` or `.md` file to your skills directory:
+3. **Skills** — Copy the skill folder to your skills directory:
    ```bash
-   cp skills/svg-professional.skill ~/.agents/skills/
+   cp -r skills/svg-professional ~/.agents/skills/
    ```
 
 4. **Use the commands** directly in Copilot chat:
