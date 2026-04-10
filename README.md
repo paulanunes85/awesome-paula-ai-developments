@@ -13,7 +13,7 @@
 
 <br/>
 
-[Plugins](#-plugins) · [Skills](#-skills) · [Agents](#-agents) · [Prompts](#-prompts) · [Instructions](#-instructions) · [Hooks](#-hooks) · [MCPs](#-mcps) · [How to Use](#-how-to-use) · [Structure](#-project-structure) · [Contributing](#-contributing)
+[Plugins](#-plugins) · [Skills](#-skills) · [Agents](#-agents) · [Workflows](#-agentic-workflows) · [Prompts](#-prompts) · [Instructions](#-instructions) · [Hooks](#-hooks) · [MCPs](#-mcps) · [How to Use](#-how-to-use) · [Structure](#-project-structure) · [Contributing](#-contributing)
 
 </div>
 
@@ -32,6 +32,7 @@ This repository is my **personal extensibility lab for AI Coding Agents**. Here 
 | 📋 **Instructions** | `.instructions.md` files with context rules |
 | 🪝 **Hooks** | Pre/post hooks for task automation |
 | 🔗 **MCPs** | Model Context Protocol servers |
+| 🗺️ **Agentic Workflows** | Multi-step orchestrated pipelines connecting agents |
 
 ---
 
@@ -235,11 +236,20 @@ Prospecting, outreach, pipeline management, call prep, and deal strategy. Works 
 
 ---
 
+## �️ Agentic Workflows
+
+> Multi-step orchestrated pipelines where multiple agents collaborate to achieve complex goals — with quality gates, conditional logic, and parallel execution.
+
+*Coming soon — contributions welcome!*
+
+---
+
 ## 📂 Project Structure
 
 ```
 awesome-paula-ai-developments/
 ├── agents/                         # 🤖 Custom agents
+├── agentic-workflows/              # 🗺️ Multi-agent orchestration pipelines
 ├── hooks/                          # 🪝 Pre/post action hooks
 ├── instructions/                   # 📋 Context rules (.instructions.md)
 ├── mcps/                           # 🔗 Model Context Protocol servers
